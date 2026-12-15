@@ -1,4 +1,4 @@
-<img src="assets/hero-ascii.svg" width="100%" alt="Adam Kwiatkowski. AI in design, marketing and art. Designing on computers since 2014. Director of post production, Warsaw.">
+<img src="assets/hero-ascii.svg" width="100%" alt="Adam Kwiatkowski. AI in design, marketing and art. In collaboration with major global players. Director of post production, Warsaw.">
 
 **I use AI to make design, marketing and art.**
 
