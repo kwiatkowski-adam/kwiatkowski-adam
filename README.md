@@ -2,7 +2,7 @@
 
 **I use AI to make design, marketing and art.**
 
-I've been making art on computers since 2014. Today that means film post-production, motion design and 3D, with AI built into how I work. I use it to find a look, build shots and take an idea from sketch to screen faster. When the tool I need doesn't exist, I make it.
+Design, Art and Marketing since 2014. Today that means film post-production, motion design and 3D for Major Global Brands, with AI built into how I work. I use it to find a look, build shots and take an idea from sketch to screen faster. When the tool I need doesn't exist, I make it.
 
 ### Work
 
