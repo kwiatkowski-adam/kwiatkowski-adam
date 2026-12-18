@@ -13,22 +13,19 @@ Film post-production and marketing content for global brands including Google, B
 
 ### Projects
 
-<a href="https://glidebox.app"><img src="assets/glidebox-ascii.svg" width="828" alt="Open GlideBox"></a>
+<a href="https://glidebox.app"><img src="assets/glidebox-card.svg" width="828" alt="Open GlideBox"></a>
 
-**[GlideBox](https://glidebox.app)** is one workspace for AI coding agents, terminals, files, a web browser and GitHub. Put any tab in any split, drag it where you want it, and see a ring light up when an agent needs you. Free and open source.<br>
+**[GlideBox](https://glidebox.app)** puts AI agents, terminals, files and GitHub side by side in one app.<br>
 `TypeScript` `React` `Electron`
 
-<a href="https://glidebox-shield.vercel.app/"><img src="assets/shield-ascii.svg" width="300" alt="Open GlideBox Shield"></a>
-<a href="https://artificialandneurons.vercel.app"><img src="assets/brain-ascii.svg" width="300" alt="Open AI and the Human Brain"></a>
+<a href="https://glidebox-shield.vercel.app/"><img src="assets/shield-card.svg" width="828" alt="Open GlideBox Shield"></a>
 
-**[GlideBox Shield](https://glidebox-shield.vercel.app/)**<br>
-<sub>(college demo project)</sub><br>
-A security scanner for apps built with AI. Paste a URL and it checks the app the way an attacker would, without changing anything. Claude then explains each hole and writes the prompt that fixes it. Team project.<br>
+**[GlideBox Shield](https://glidebox-shield.vercel.app/)** finds security holes in apps built with AI and writes the prompts that fix them.<br>
 `TypeScript` `React` `three.js` `Vite`
 
-**[AI and the Human Brain](https://artificialandneurons.vercel.app)**<br>
-<sub>(college demo project)</sub><br>
-A lecture that runs in the browser. It compares brains with artificial neural networks, using 3D scenes built from real brain data. Team project.<br>
+<a href="https://artificialandneurons.vercel.app"><img src="assets/brain-card.svg" width="828" alt="Open AI and the Human Brain"></a>
+
+**[AI and the Human Brain](https://artificialandneurons.vercel.app)** is a 3D lecture in the browser comparing brains with neural networks.<br>
 `JavaScript` `three.js` `Vite` `Python`
 
 ### Skills
