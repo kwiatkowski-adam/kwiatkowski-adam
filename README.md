@@ -18,12 +18,11 @@ Film post-production and marketing content for global brands including Google, B
 **[GlideBox](https://glidebox.app)** puts AI agents, terminals, files and GitHub side by side in one app.<br>
 `TypeScript` `React` `Electron`
 
-<a href="https://glidebox-shield.vercel.app/"><img src="assets/shield-card.svg" width="828" alt="Open GlideBox Shield"></a>
+<a href="https://glidebox-shield.vercel.app/"><img src="assets/shield-tile.svg" width="412" alt="Open GlideBox Shield"></a>
+<a href="https://artificialandneurons.vercel.app"><img src="assets/brain-tile.svg" width="412" alt="Open AI and the Human Brain"></a>
 
 **[GlideBox Shield](https://glidebox-shield.vercel.app/)** finds security holes in apps built with AI and writes the prompts that fix them.<br>
 `TypeScript` `React` `three.js` `Vite`
-
-<a href="https://artificialandneurons.vercel.app"><img src="assets/brain-card.svg" width="828" alt="Open AI and the Human Brain"></a>
 
 **[AI and the Human Brain](https://artificialandneurons.vercel.app)** is a 3D lecture in the browser comparing brains with neural networks.<br>
 `JavaScript` `three.js` `Vite` `Python`
